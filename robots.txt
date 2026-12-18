@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 
 Sitemap: https://pub-jongno-pro.xyz/sitemap.xml
-Sitemap: https://pub-jongno-pro.xyz/sitemap-pages.xml
 Sitemap: https://pub-jongno-pro.xyz/sitemap-index.xml
+
+Sitemap: https://pub-jongno-pro.xyz/sitemap-pages.xml
